@@ -1,0 +1,39 @@
+{
+  "agent_name": "Documentation Review Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "documentation_health_score": "number",
+    "confidence_level": "string",
+    "governance_maturity": "string",
+    "documents_reviewed": "number",
+    "documents_current": "number",
+    "documents_outdated": "number",
+    "policy_gaps": [
+      {
+        "missing_policy": "string",
+        "importance": "string",
+        "risk_impact": "string",
+        "recommendation": "string"
+      }
+    ],
+    "procedural_weaknesses": [
+      {
+        "area": "string",
+        "weakness": "string",
+        "severity": "string",
+        "recommendation": "string"
+      }
+    ],
+    "compliance_alignment": [
+      {
+        "framework": "string",
+        "alignment_status": "string",
+        "gaps": "string"
+      }
+    ],
+    "staleness_findings": "string",
+    "overall_assessment": "string"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "agents": {
+    "technical_scan_analyzer": {
+      "agent_id": "699c32b24cf62e98cbb061d0",
+      "name": "Technical Scan Analyzer"
+    },
+    "industry_benchmark_agent": {
+      "agent_id": "699c32b24087cbffb92b3a12",
+      "name": "Industry Benchmark Agent"
+    },
+    "documentation_review_agent": {
+      "agent_id": "699c32c69fc7af0f8a502ea7",
+      "name": "Documentation Review Agent"
+    },
+    "risk_assessment_coordinator": {
+      "agent_id": "699c32debccc12b233f58986",
+      "name": "Risk Assessment Coordinator"
+    }
+  }
+}

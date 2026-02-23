@@ -1,0 +1,108 @@
+{
+  "agent_name": "Risk Assessment Coordinator",
+  "agent_id": "699c32debccc12b233f58986",
+  "description": "Orchestrates the three analysis sub-agents, aggregates their findings into a unified risk confidence score, identifies hidden vulnerabilities across all dimensions, and produces the final remediation-prioritized report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_risk_score": "number",
+    "confidence_interval": "string",
+    "risk_rating": "string",
+    "executive_summary": "string",
+    "category_scores": {
+      "technical": {
+        "score": "number",
+        "confidence": "string",
+        "summary": "string"
+      },
+      "benchmark": {
+        "score": "number",
+        "confidence": "string",
+        "summary": "string"
+      },
+      "documentation": {
+        "score": "number",
+        "confidence": "string",
+        "summary": "string"
+      }
+    },
+    "hidden_vulnerabilities": [
+      {
+        "title": "string",
+        "description": "string",
+        "severity": "string",
+        "likelihood": "string",
+        "affected_dimensions": "string",
+        "potential_claim_impact": "string"
+      }
+    ],
+    "remediation_recommendations": [
+      {
+        "priority": "number",
+        "title": "string",
+        "description": "string",
+        "category": "string",
+        "estimated_risk_reduction": "string",
+        "effort_level": "string",
+        "timeline": "string"
+      }
+    ],
+    "risk_trend_indicator": "string",
+    "underwriter_notes": "string"
+  },
+  "example_response": {
+    "overall_risk_score": 0,
+    "confidence_interval": "sample string",
+    "risk_rating": "sample string",
+    "executive_summary": "sample string",
+    "category_scores": {
+      "technical": {
+        "score": 0,
+        "confidence": "sample string",
+        "summary": "sample string"
+      },
+      "benchmark": {
+        "score": 0,
+        "confidence": "sample string",
+        "summary": "sample string"
+      },
+      "documentation": {
+        "score": 0,
+        "confidence": "sample string",
+        "summary": "sample string"
+      }
+    },
+    "hidden_vulnerabilities": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "severity": "sample string",
+        "likelihood": "sample string",
+        "affected_dimensions": "sample string",
+        "potential_claim_impact": "sample string"
+      }
+    ],
+    "remediation_recommendations": [
+      {
+        "priority": 0,
+        "title": "sample string",
+        "description": "sample string",
+        "category": "sample string",
+        "estimated_risk_reduction": "sample string",
+        "effort_level": "sample string",
+        "timeline": "sample string"
+      }
+    ],
+    "risk_trend_indicator": "sample string",
+    "underwriter_notes": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

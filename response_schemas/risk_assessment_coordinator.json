@@ -1,0 +1,52 @@
+{
+  "agent_name": "Risk Assessment Coordinator",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "response_schema": {
+    "overall_risk_score": "number",
+    "confidence_interval": "string",
+    "risk_rating": "string",
+    "executive_summary": "string",
+    "category_scores": {
+      "technical": {
+        "score": "number",
+        "confidence": "string",
+        "summary": "string"
+      },
+      "benchmark": {
+        "score": "number",
+        "confidence": "string",
+        "summary": "string"
+      },
+      "documentation": {
+        "score": "number",
+        "confidence": "string",
+        "summary": "string"
+      }
+    },
+    "hidden_vulnerabilities": [
+      {
+        "title": "string",
+        "description": "string",
+        "severity": "string",
+        "likelihood": "string",
+        "affected_dimensions": "string",
+        "potential_claim_impact": "string"
+      }
+    ],
+    "remediation_recommendations": [
+      {
+        "priority": "number",
+        "title": "string",
+        "description": "string",
+        "category": "string",
+        "estimated_risk_reduction": "string",
+        "effort_level": "string",
+        "timeline": "string"
+      }
+    ],
+    "risk_trend_indicator": "string",
+    "underwriter_notes": "string"
+  }
+}

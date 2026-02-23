@@ -1,0 +1,43 @@
+{
+  "agent_name": "Technical Scan Analyzer",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "technical_risk_score": "number",
+    "confidence_level": "string",
+    "total_vulnerabilities": "number",
+    "critical_count": "number",
+    "high_count": "number",
+    "medium_count": "number",
+    "low_count": "number",
+    "top_critical_findings": [
+      {
+        "title": "string",
+        "severity": "string",
+        "cve_id": "string",
+        "exploitability": "string",
+        "description": "string",
+        "affected_systems": "string",
+        "recommendation": "string"
+      }
+    ],
+    "misconfigurations": [
+      {
+        "area": "string",
+        "finding": "string",
+        "risk_level": "string",
+        "remediation": "string"
+      }
+    ],
+    "attack_surface_summary": "string",
+    "hidden_vulnerabilities": [
+      {
+        "title": "string",
+        "description": "string",
+        "potential_impact": "string",
+        "likelihood": "string"
+      }
+    ]
+  }
+}

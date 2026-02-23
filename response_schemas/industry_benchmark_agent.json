@@ -1,0 +1,32 @@
+{
+  "agent_name": "Industry Benchmark Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "benchmark_score": "number",
+    "confidence_level": "string",
+    "overall_maturity": "string",
+    "frameworks_evaluated": [
+      {
+        "framework_name": "string",
+        "compliance_percentage": "number",
+        "maturity_level": "string",
+        "key_gaps": "string",
+        "key_strengths": "string"
+      }
+    ],
+    "control_gaps": [
+      {
+        "control_id": "string",
+        "control_name": "string",
+        "current_state": "string",
+        "expected_state": "string",
+        "priority": "string",
+        "remediation": "string"
+      }
+    ],
+    "peer_comparison_summary": "string",
+    "industry_risk_context": "string"
+  }
+}
